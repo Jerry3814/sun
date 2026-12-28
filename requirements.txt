@@ -1,0 +1,5 @@
+# 喜悦关怀 · 成就版 —— 桌面版依赖（Windows x64，建议 Python 3.9 ~ 3.11）
+# 模型权重、语音模型与 llama.cpp 运行时不在 PyPI，请见 assets/README.md。
+PyQt5>=5.15
+vosk>=0.3.45
+sounddevice>=0.4.6

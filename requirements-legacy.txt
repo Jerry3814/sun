@@ -1,0 +1,8 @@
+# 旧版 Flask 网页原型（legacy/）依赖
+Flask>=2.0
+numpy>=1.23
+
+# 可选：只有直接使用 legacy/daughter.py（PyTorch 版 Daughter 实现）时才需要；
+# Flask 原型使用的是纯 NumPy 的 daughter_numpy.py，不需要 torch。
+# torch
+# safetensors

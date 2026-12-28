@@ -1,0 +1,39 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Build output ----------
+build/
+dist/
+*.spec
+
+# ---------- Runtime data / logs ----------
+*.log
+state.json
+error.log
+llama_server.log
+
+# ---------- Large local AI assets (not stored in git) ----------
+# See assets/README.md for the expected layout.
+/assets/*.gguf
+/assets/*.safetensors
+/assets/vosk-model-*/
+/runtime/
+/release/
+/model.gguf
+/model.safetensors
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
